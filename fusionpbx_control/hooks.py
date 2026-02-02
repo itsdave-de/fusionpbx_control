@@ -1,10 +1,17 @@
 app_name = "fusionpbx_control"
-app_title = "Fusionpbx Control"
+app_title = "FusionPBX Control"
 app_publisher = "Luiz Costa"
 app_description = "FusionPBX server management"
 app_email = "l.costa@itsdave.de"
 app_license = "MIT"
 # required_apps = []
+
+add_to_apps_screen = [{
+    "name": "FusionPBX Control",
+    "logo": "/assets/fusionpbx_control/icons/voip.svg",
+    "title": "FusionPBX Control",
+    "route": "/desk/fusionpbx",
+}]
 
 # Includes in <head>
 # ------------------
